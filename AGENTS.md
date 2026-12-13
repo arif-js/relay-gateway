@@ -1,5 +1,9 @@
 # relay-gateway — guide for AI coding agents
 
+<!-- agent-protocol:start -->
+> **Maintainer notes.** If a `STATUS.md` file exists in this folder, read it before any change and update it before you finish. It holds private working notes and is not part of this repository: never commit it, and never copy from it into tracked files.
+<!-- agent-protocol:end -->
+
 relay-gateway is an open-source, self-hostable multi-tenant messaging platform on Telegram: each
 of your customers connects their own Telegram bot through a link, and you message their end-users
 from it through one API, one webhook, and one MCP server.
