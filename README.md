@@ -196,21 +196,54 @@ While SaaS vendors can provision tenants via REST API (`POST /v1/tenants`), Rela
 3. If new, they follow the 1-click wizard to launch and connect their branded Telegram bot.
 4. Merchants can view their live message stream, bot connection status, and API credentials from a self-serve dashboard without platform admin intervention.
 
-## For AI agents
+## For AI agents (Self-Hosted MCP)
 
-The same operations are MCP tools. Point your client at the stdio server:
+Relay Gateway includes a local **stdio MCP server** (`dist/mcp.js`) that wraps the same `Relay`
+service as the HTTP API using your platform `adminKey`. It is designed for **self-hosted
+instances** (there is no public remote HTTP `/mcp` endpoint on `relay.arifcodes.com`).
 
+### How to run it
+
+1. Build the server once in your self-hosted checkout:
+   ```sh
+   npm ci && npm run build
+   ```
+2. Point your MCP client (Claude Desktop, Claude Code, Cursor, Antigravity, Codex) at `dist/mcp.js`:
+
+**Local SQLite (VPS / local machine):**
 ```json
 {
   "mcpServers": {
     "relay-gateway": {
       "command": "node",
       "args": ["/path/to/relay-gateway/dist/mcp.js"],
-      "env": { "RELAY_DATA_DIR": "/path/to/data" }
+      "env": {
+        "RELAY_DATA_DIR": "/path/to/data"
+      }
     }
   }
 }
 ```
+
+**Remote Turso database (matches a Vercel/Turso self-host):**
+```json
+{
+  "mcpServers": {
+    "relay-gateway": {
+      "command": "node",
+      "args": ["/path/to/relay-gateway/dist/mcp.js"],
+      "env": {
+        "RELAY_DATABASE_URL": "libsql://your-db.turso.io",
+        "RELAY_DATABASE_AUTH_TOKEN": "your-turso-token",
+        "RELAY_ADMIN_KEY": "rg_admin_...",
+        "RELAY_ENCRYPTION_KEY": "your-32-byte-hex-or-base64-key"
+      }
+    }
+  }
+}
+```
+
+You can test the MCP tools interactively with `npm run inspect` (uses `@modelcontextprotocol/inspector`).
 
 | Tool | What it does |
 |---|---|
