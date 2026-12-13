@@ -235,7 +235,7 @@ A bot can only message people who have started a chat with it. That is Telegram'
 
 ## Pricing
 
-Free, for now. Both plans.
+Both plans are currently free.
 
 | | Self-host | Hosted |
 |---|---|---|
@@ -244,16 +244,9 @@ Free, for now. Both plans.
 | Messages/month per tenant | Unlimited | 2,000 |
 | Webhooks | Unlimited | 5 |
 
-Telegram charges nothing for normal sending, so the whole platform costs **us** one $5-a-month
-server and a domain. While there are no users to serve there is nothing to charge for, so the
-hosted plan is free too.
-
-The hosted plan allows up to three tenants, with a separate 2,000-message monthly limit for each
-tenant. If you need different limits or more control, self-host it under AGPL-3.0.
-
-There is no billing integration yet. The limits are enforced in code; the money is not collected.
-When enough users show up to want a real tier, that is a decision to make, and `priceUsd` in
-`src/core/plans.ts` is where it goes.
+Telegram charges nothing for normal sending, so self-hosting only takes a ~$5-a-month VPS and a
+domain. The hosted plan (`relay.arifcodes.com`) includes up to 3 tenants with 2,000 messages/month
+per tenant and 5 webhooks; self-host under AGPL-3.0 if you need higher limits or full control.
 
 ## Deploying it
 
