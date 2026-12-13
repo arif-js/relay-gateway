@@ -1,5 +1,9 @@
 # relay-gateway — guide for AI coding agents
 
+<!-- agent-protocol:start -->
+> **Agent protocol (Apps for All).** Before any change, read in order: `../../../../AGENTS.md` (portfolio rules and session protocol), `../../../AGENTS.md` and `../../../STATUS.md` (lifecycle row: **telegram-relay**), this file, then `STATUS.md` in this folder (working state). Before you finish: run the checks in this file, add a session log entry to `STATUS.md`, and update the workspace `STATUS.md` row if a version, track, deploy or publish fact changed.
+<!-- agent-protocol:end -->
+
 relay-gateway is an open-source, self-hostable multi-tenant messaging platform on Telegram: each
 of your customers connects their own Telegram bot through a link, and you message their end-users
 from it through one API, one webhook, and one MCP server.

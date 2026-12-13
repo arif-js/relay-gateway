@@ -1,1 +1,3 @@
-# GEMINI\n\nThis file imports the project's agent instructions. Read **AGENTS.md** — it is the single\nsource of truth for every tool. Edit **AGENTS.md**, never this file.\n\n@AGENTS.md\n
+# GEMINI
+
+Read and follow [AGENTS.md](AGENTS.md), the single source of truth for every tool, and [STATUS.md](STATUS.md) for the working state. Edit **AGENTS.md**, never this file.
