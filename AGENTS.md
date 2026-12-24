@@ -37,7 +37,8 @@ customer" and the reader has to guess which one, the sentence is wrong.
 
 ## Status
 
-M0–M4 in progress. Pre-release (0.1). No public contract is frozen yet.
+Live at https://relay.arifcodes.com, still pre-release (0.x): no public contract is frozen yet. The
+milestones are in `docs/plan.md`.
 
 ## Capability modes
 
