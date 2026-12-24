@@ -11,3 +11,6 @@ relay.env
 .relay-gateway/
 *.sqlite
 *.sqlite-journal
+
+# Private maintainer notes, never committed
+/STATUS.md
