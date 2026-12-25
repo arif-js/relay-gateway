@@ -181,6 +181,13 @@ These are verified problems with the chosen stack. Don't rediscover them:
 - The demo flow (connect → send → log) is covered end to end against the fake client.
 - The web UI has its own test file. Escaping bugs live there, not in the browser.
 
+## Deploy
+
+- The hosted site (https://relay.arifcodes.com) runs on Vercel, and a push to `main` starts a
+  Vercel deployment. This includes merging a pull request.
+- Ask the maintainer before pushing or merging to `main`, and before changing Vercel settings or
+  env vars. Self hosting is in `docs/deployment.md`.
+
 ## Working style
 
 - Small, focused changes. Read the code around your change and match its conventions before
