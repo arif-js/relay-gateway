@@ -8,6 +8,7 @@
 [![Node.js](https://img.shields.io/badge/Node-%3E%3D22.16-brightgreen.svg)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue.svg)](https://www.typescriptlang.org/)
 [![Live Demo](https://img.shields.io/badge/Demo-relay.arifcodes.com-orange.svg)](https://relay.arifcodes.com)
+[![GitHub stars](https://img.shields.io/github/stars/arif-js/relay-gateway?style=social)](https://github.com/arif-js/relay-gateway)
 
 **Self-hostable Telegram messaging infrastructure for SaaS products.**
 
@@ -373,6 +374,12 @@ isolation, the plan limits, the crypto, the rate limiter, the HTTP API, the MCP 
 real client/server pair, and the web UI.
 
 `AGENTS.md` is the guide for AI coding agents working on this repo. `docs/plan.md` is the design.
+
+## Support
+
+If Relay Gateway helped you, please consider giving it a star on GitHub.
+
+Found a bug or have a suggestion? Open an [issue](https://github.com/arif-js/relay-gateway/issues).
 
 ## License
 
